@@ -1354,3 +1354,49 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
 @media(max-width:800px){.fx-research-hero{grid-template-columns:1fr;padding:60px 6% 30px;text-align:center}.fx-research-hero-copy{margin:auto}.fx-research-hero-copy>p:not(.fx-eyebrow){font-size:14px}.fx-research-hero-art{width:min(78vw,320px)}.fx-research-intro,.fx-research-domains,.fx-research-current{padding:65px 6%}.fx-research-intro-grid,.fx-research-heading{grid-template-columns:1fr;gap:20px}.fx-method-strip{grid-template-columns:repeat(2,1fr)}.fx-research-domains{padding-inline:6%}}
 @media(max-width:560px){.fx-research-hero h1{font-size:39px}.fx-domain-cards{grid-template-columns:1fr}.fx-domain-card:last-child{grid-column:auto}.fx-work-list article{grid-template-columns:44px 1fr;gap:12px}.fx-work-status{grid-column:2;justify-self:start}.fx-work-body h3{font-size:17px}.fx-method-strip>div{padding:15px 12px}.fx-method-strip strong{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.fx-research-stars,.fx-research-orbit,.r-node{animation:none!important}.fx-domain-card,.fx-work-list article{transition:none!important}}
+
+
+/* PUBLICATIONS PAGE */
+.fx-publications{background:#061326;color:#f5f8ff;overflow:hidden}
+.fx-pub-hero{position:relative;isolation:isolate;min-height:400px;padding:75px 6%;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 78% 45%,#174a79 0%,transparent 44%),linear-gradient(115deg,#061326,#081b34)}
+.fx-pub-stars{position:absolute;inset:0;z-index:-1;opacity:.4;background-image:radial-gradient(#6edcff 1px,transparent 1.5px),radial-gradient(#9979ff 1px,transparent 1.5px);background-size:125px 125px,185px 185px;animation:fx-starfield-drift 42s linear infinite}
+.fx-pub-hero-copy{max-width:730px;position:relative;z-index:2}
+.fx-pub-hero h1{font-size:clamp(40px,5.2vw,68px);line-height:1.07;letter-spacing:-.05em;margin:14px 0 18px}
+.fx-pub-hero h1 em,.fx-pub-heading h2 em,.fx-pub-cta h2 em{font-style:normal;background:linear-gradient(90deg,#29d6ee,#5b9eff,#a879ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.fx-pub-hero-copy>p:not(.fx-eyebrow){max-width:650px;color:#bfd0e3;font-size:15px;line-height:1.85}
+.fx-pub-hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:25px}
+.fx-pub-hero-meta span{font-size:9px;letter-spacing:.13em;color:#8fb7d4;border-bottom:1px solid #277da4;padding-bottom:7px}
+.fx-pub-hero-mark{width:min(100%,330px);aspect-ratio:1;margin:auto;position:relative;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#123b62,#07192e 65%,transparent 72%)}
+.fx-pub-hero-mark img{width:38%;z-index:2;filter:drop-shadow(0 0 22px #24d9ff88);animation:fx-planet-float 6s ease-in-out infinite}
+.fx-pub-orbit{position:absolute;width:95%;height:40%;border:1px solid #34d5f2aa;border-radius:50%;transform:rotate(-32deg);animation:fx-ring-a 20s linear infinite}
+.fx-pub-orbit.two{width:72%;height:100%;border-color:#9b6cff88;animation:fx-rotate 28s linear infinite}
+.fx-pub-content{max-width:1280px;margin:auto;padding:80px 6%}
+.fx-pub-heading{display:grid;grid-template-columns:1fr .8fr;gap:8%;align-items:end;margin-bottom:44px}
+.fx-pub-heading h2{font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.04em}
+.fx-pub-heading>p{color:#aec1d7;font-size:13px;line-height:1.85}
+.fx-pub-group-title{display:flex;align-items:center;gap:18px;margin:42px 0 17px;padding-bottom:15px;border-bottom:1px solid #244866}
+.fx-pub-group-title>span{font-size:25px;color:#46d9f2;font-weight:800}
+.fx-pub-group-title small{font-size:9px;letter-spacing:.18em;color:#68c9e9;font-weight:800}
+.fx-pub-group-title h3{font-size:21px;margin-top:3px}
+.fx-pub-card{padding:26px 28px;margin-bottom:14px;border:1px solid #1b4c70;border-radius:16px;background:linear-gradient(145deg,#0d2846,#091a30);transition:transform .25s,border-color .25s,box-shadow .25s}
+.fx-pub-card:hover{transform:translateY(-3px);border-color:#36cffa;box-shadow:0 12px 28px #008dff20}
+.fx-pub-card.featured{border-color:#2a91bd;box-shadow:inset 3px 0 #35d9f4}
+.fx-pub-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.fx-pub-type{font-size:9px;letter-spacing:.16em;color:#72cce9;font-weight:800}
+.fx-pub-index{padding:5px 9px;border:1px solid #237f75;border-radius:20px;color:#8ce7cb;font-size:9px;letter-spacing:.07em}
+.fx-pub-index.neutral{border-color:#596c81;color:#b1c0d0}
+.fx-pub-card h3{font-size:clamp(17px,2vw,21px);line-height:1.45;margin:15px 0 9px}
+.fx-pub-authors{font-size:12px;color:#c2d3e6;line-height:1.7}
+.fx-pub-authors strong{color:#fff}
+.fx-pub-description{font-size:12px;line-height:1.8;color:#9fb3ca;margin-top:12px;max-width:950px}
+.fx-pub-meta{display:flex;gap:17px;flex-wrap:wrap;margin-top:17px;color:#91abc5;font-size:10px}
+.fx-pub-actions{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #1e3d5a}
+.fx-pub-actions a{font-size:11px;font-weight:700;color:#69ddf5}
+.fx-pub-actions a:hover{color:#c6a3ff}
+.fx-pub-note{margin-top:25px;padding:16px 18px;border-left:2px solid #39cce9;background:#0a2038;color:#91a9c1;font-size:11px;line-height:1.8}
+.fx-pub-cta{text-align:center;padding:80px 6%;background:radial-gradient(ellipse at 50% 100%,#174d7c 0%,transparent 60%),#081a30;border-top:1px solid #173e60}
+.fx-pub-cta h2{font-size:clamp(34px,5vw,52px);line-height:1.1;letter-spacing:-.04em;margin:12px 0}
+.fx-pub-cta>p:not(.fx-eyebrow){color:#afc1d5;margin:0 auto 24px;max-width:620px;line-height:1.8;font-size:13px}
+@media(max-width:800px){.fx-pub-hero{grid-template-columns:1fr;padding:60px 6% 30px;text-align:center}.fx-pub-hero-copy{margin:auto}.fx-pub-hero-mark{width:min(75vw,290px)}.fx-pub-hero-meta{justify-content:center}.fx-pub-content{padding:65px 6%}.fx-pub-heading{grid-template-columns:1fr;gap:18px}}
+@media(max-width:520px){.fx-pub-hero h1{font-size:39px}.fx-pub-card{padding:21px 18px}.fx-pub-card h3{font-size:17px}.fx-pub-meta{gap:10px}}
+@media(prefers-reduced-motion:reduce){.fx-pub-stars,.fx-pub-hero-mark img,.fx-pub-orbit{animation:none!important}.fx-pub-card{transition:none!important}}
