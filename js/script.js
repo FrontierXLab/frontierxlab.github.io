@@ -101,7 +101,23 @@ if (menuToggle && navMenu) {
     menuToggle.addEventListener("click", () => {
 
         navMenu.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", navMenu.classList.contains("active") ? "true" : "false");
 
     });
 
+}
+
+
+// Subtle pointer-responsive card depth (disabled for touch and reduced motion)
+if (window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll(".card, .about-card, .stat-card").forEach(card => {
+    card.addEventListener("pointermove", event => {
+      const rect = card.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      card.style.transform = `translateY(-6px) perspective(900px) rotateX(${-y * 2}deg) rotateY(${x * 2}deg)`;
+    });
+    card.addEventListener("pointerleave", () => { card.style.transform = ""; });
+  });
 }
