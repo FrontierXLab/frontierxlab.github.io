@@ -1216,3 +1216,33 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
 @keyframes fx-button-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 @media(max-width:800px){.fx-planet{animation-duration:8s}.fx-domain{animation-duration:6.5s}.fx-stars{animation-duration:52s}}
 @media(prefers-reduced-motion:reduce){.fx-hero,.fx-stars,.fx-planet,.fx-planet:after,.fx-planet-shine,.fx-land,.fx-planet-halo,.fx-ring,.fx-domain,.fx-domain b,.fx-platform,.fx-focus-card:before,.fx-pill span,.fx-button.primary{animation:none!important;transition:none!important}.fx-planet,.fx-domain,.fx-focus-card{translate:none}}
+
+
+/* MOTION FIX: make movement unmistakable and cache-safe */
+.fx-hero{background-size:160% 160%;animation:fx-nebula-drift 18s ease-in-out infinite alternate!important}
+.fx-stars{animation:fx-starfield-drift 24s linear infinite!important}
+.fx-planet{animation:fx-planet-float 5.8s ease-in-out infinite!important}
+.fx-ring{position:absolute;will-change:transform}
+.ring-a{animation:fx-ring-a 14s linear infinite!important}
+.ring-b{animation:fx-rotate 19s linear infinite!important}
+.ring-c{animation:fx-rotate-rev 27s linear infinite!important}
+.fx-ring:after{content:"";position:absolute;top:50%;left:0;width:10px;height:10px;margin:-5px;border-radius:50%;background:#a8f5ff;box-shadow:0 0 9px 3px #22cfff,0 0 22px 7px #167bff88}
+.ring-b:after{background:#d8b5ff;box-shadow:0 0 9px 3px #a96cff,0 0 22px 7px #8c4cff88}
+.ring-c:after{width:7px;height:7px;background:#fff;margin:-3.5px}
+.fx-domain{animation:fx-node-float 3.8s ease-in-out infinite!important}
+.fx-domain b{animation:fx-node-glow 2.5s ease-in-out infinite!important}
+.fx-platform{animation:fx-platform-pulse 2.8s ease-in-out infinite!important}
+.fx-planet-halo{animation:fx-halo-breathe 4.5s ease-in-out infinite!important}
+.fx-focus-card:before{animation-duration:5.5s!important}
+@media(max-width:800px){
+ .fx-planet{animation-duration:6.8s!important}
+ .ring-a{animation-duration:17s!important}.ring-b{animation-duration:23s!important}.ring-c{animation-duration:31s!important}
+ .fx-domain{animation-duration:4.6s!important}
+}
+/* Reduced-motion users still get gentle, slow ambient motion rather than a frozen hero. */
+@media(prefers-reduced-motion:reduce){
+ .fx-hero,.fx-stars,.fx-planet,.fx-planet:after,.fx-planet-shine,.fx-land,.fx-planet-halo,.fx-ring,.fx-domain,.fx-domain b,.fx-platform,.fx-focus-card:before,.fx-pill span,.fx-button.primary{animation-duration:24s!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important}
+ .fx-planet{animation-name:fx-planet-float!important}
+ .ring-a{animation-name:fx-ring-a!important}.ring-b{animation-name:fx-rotate!important}.ring-c{animation-name:fx-rotate-rev!important}
+ .fx-domain{animation-name:fx-node-float!important}
+}
