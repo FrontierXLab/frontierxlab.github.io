@@ -121,3 +121,30 @@ if (window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
     card.addEventListener("pointerleave", () => { card.style.transform = ""; });
   });
 }
+
+/* Hero globe parallax — pointer devices only; CSS motion remains active on touch devices. */
+(() => {
+  const scene = document.querySelector(".fx-universe");
+  const hero = document.querySelector(".fx-hero");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (!scene || !hero || reduceMotion || !finePointer) return;
+  let frame = 0, targetX = 0, targetY = 0, currentX = 0, currentY = 0;
+  const planet = scene.querySelector(".fx-planet");
+  const render = () => {
+    currentX += (targetX - currentX) * .07;
+    currentY += (targetY - currentY) * .07;
+    scene.style.setProperty("--pointer-x", currentX.toFixed(2) + "px");
+    scene.style.setProperty("--pointer-y", currentY.toFixed(2) + "px");
+    if (planet) planet.style.translate = currentX * .35 + "px " + currentY * .35 + "px";
+    if (Math.abs(targetX-currentX)>.05 || Math.abs(targetY-currentY)>.05) frame=requestAnimationFrame(render);
+    else frame=0;
+  };
+  hero.addEventListener("pointermove", event => {
+    const rect = hero.getBoundingClientRect();
+    targetX = ((event.clientX - rect.left) / rect.width - .5) * 18;
+    targetY = ((event.clientY - rect.top) / rect.height - .5) * 14;
+    if (!frame) frame=requestAnimationFrame(render);
+  }, {passive:true});
+  hero.addEventListener("pointerleave", () => { targetX=0; targetY=0; if(!frame) frame=requestAnimationFrame(render); }, {passive:true});
+})();
