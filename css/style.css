@@ -1253,3 +1253,47 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
 .fx-planet-brand img{width:42%;height:auto;max-height:100px;object-fit:contain}
 .fx-planet-brand b{display:none}
 @media(max-width:800px){.fx-brand{width:clamp(190px,48vw,290px);max-width:72vw}.fx-brand img{max-height:54px}}
+
+
+/* ABOUT PAGE — FRONTIERXLAB DARK EDITORIAL SYSTEM */
+.fx-about{background:#061326;color:#f5f8ff;overflow:hidden}
+.fx-about-hero{position:relative;isolation:isolate;min-height:480px;padding:90px 5% 80px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px;background:radial-gradient(ellipse at 78% 50%,#143e70 0%,transparent 42%),linear-gradient(120deg,#061326,#081b34)}
+.fx-about-stars{position:absolute;inset:0;z-index:-1;opacity:.4;background-image:radial-gradient(#6edcff 1px,transparent 1.5px),radial-gradient(#9a75ff 1px,transparent 1.5px);background-size:110px 110px,170px 170px;animation:fx-starfield-drift 40s linear infinite}
+.fx-about-hero-inner{max-width:760px;position:relative;z-index:2}
+.fx-about-hero h1{font-size:clamp(38px,5vw,66px);line-height:1.08;letter-spacing:-.05em;margin:12px 0 22px}
+.fx-about-hero h1 em,.fx-about-intro h2 em,.fx-about-domain-heading h2 em,.fx-about-collab h2 em{font-style:normal;background:linear-gradient(90deg,#29d6ee,#5b9eff,#a879ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.fx-about-lead{max-width:690px;color:#c4d3e6;font-size:17px;line-height:1.8;margin-bottom:28px}
+.fx-about-emblem{position:relative;width:min(100%,360px);aspect-ratio:1;margin:auto;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#12365d 0%,#0a203b 52%,transparent 72%)}
+.fx-about-emblem img{width:44%;z-index:2;filter:drop-shadow(0 0 24px #2acfff99);animation:fx-planet-float 6s ease-in-out infinite}
+.fx-about-emblem span{position:absolute;bottom:16%;font-size:9px;letter-spacing:.22em;color:#a9c7e7}
+.fx-about-orbit{position:absolute;width:94%;height:40%;border:1px solid #39caffaa;border-radius:50%;transform:rotate(-35deg);box-shadow:0 0 22px #129bff33;animation:fx-ring-a 18s linear infinite}
+.fx-about-orbit.orbit-two{width:72%;height:100%;border-color:#9e6bff88;transform:rotate(48deg);animation:fx-rotate 25s linear infinite}
+.fx-about-intro,.fx-about-principles,.fx-about-domains{padding:90px 5%;max-width:1500px;margin:auto}
+.fx-about-section-label{display:flex;align-items:center;gap:14px;color:#c4d5e9;font-size:12px;font-weight:700;letter-spacing:.2em;margin-bottom:34px}
+.fx-about-section-label span{color:#43d8f3;font-variant-numeric:tabular-nums}
+.fx-about-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}
+.fx-about-intro h2,.fx-about-domain-heading h2{font-size:clamp(30px,4vw,48px);line-height:1.17;letter-spacing:-.04em}
+.fx-about-intro-grid>div:last-child p{color:#b7c8dc;font-size:15px;line-height:1.9;margin-bottom:18px}
+.fx-about-principles{max-width:none;background:linear-gradient(180deg,#081a30,#071629);padding-inline:max(5%,calc((100% - 1350px)/2))}
+.fx-about-card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fx-about-card{padding:30px 26px;border:1px solid #1a527b;border-radius:18px;background:linear-gradient(145deg,#0e2a49,#091b32);box-shadow:inset 0 1px #ffffff0a;transition:transform .3s,border-color .3s,box-shadow .3s}
+.fx-about-card:hover{transform:translateY(-6px);border-color:#36cffa;box-shadow:0 15px 35px #008dff22}
+.fx-about-card-icon{font-size:34px;color:#55dfff;margin-bottom:22px}
+.fx-about-card h3{font-size:20px;line-height:1.35;margin:10px 0 14px}
+.fx-about-card>p:last-child{font-size:13px;line-height:1.8;color:#aebfd3}
+.fx-about-domain-heading{display:grid;grid-template-columns:1fr .8fr;gap:8%;align-items:end;margin-bottom:34px}
+.fx-about-domain-heading>p{color:#adbed3;line-height:1.8}
+.fx-about-domain-list{border-top:1px solid #244665}
+.fx-about-domain-list>a{display:grid;grid-template-columns:65px 1fr 30px;align-items:center;gap:20px;padding:22px 8px;border-bottom:1px solid #244665;transition:background .25s,padding .25s}
+.fx-about-domain-list>a:hover{background:#0c2440;padding-left:18px;padding-right:18px}
+.fx-about-domain-list>a>b{font-size:13px;color:#49d8f2}
+.fx-about-domain-list strong{display:block;color:#f3f7ff;font-size:16px;margin-bottom:5px}
+.fx-about-domain-list small{display:block;color:#9fb3ca;font-size:12px;line-height:1.5}
+.fx-about-domain-list i{font-style:normal;color:#61dff6;font-size:22px}
+.fx-about-collab{padding:85px 5%;background:radial-gradient(ellipse at 50% 100%,#174d7c 0%,transparent 60%),#081a30;text-align:center;border-top:1px solid #163c60}
+.fx-about-collab-inner{max-width:760px;margin:auto}
+.fx-about-collab h2{font-size:clamp(36px,5vw,58px);line-height:1.1;letter-spacing:-.045em;margin:14px 0}
+.fx-about-collab-inner>p:not(.fx-eyebrow){max-width:650px;margin:0 auto 25px;color:#b8c9dc;line-height:1.8}
+@media(max-width:800px){.fx-about-hero{grid-template-columns:1fr;padding:65px 6% 35px;text-align:center}.fx-about-hero-inner{margin:auto}.fx-about-lead{font-size:15px}.fx-about-emblem{width:min(75vw,300px)}.fx-about-intro-grid,.fx-about-domain-heading{grid-template-columns:1fr;gap:24px}.fx-about-card-grid{grid-template-columns:1fr}.fx-about-intro,.fx-about-principles,.fx-about-domains{padding:65px 6%}.fx-about-principles{padding-inline:6%}}
+@media(max-width:520px){.fx-about-hero h1{font-size:38px}.fx-about-domain-list>a{grid-template-columns:34px 1fr 20px;gap:10px;padding:18px 0}.fx-about-domain-list strong{font-size:14px}.fx-about-domain-list small{font-size:11px}.fx-about-collab{padding:65px 6%}}
+@media(prefers-reduced-motion:reduce){.fx-about-stars,.fx-about-emblem img,.fx-about-orbit{animation:none!important}.fx-about-card,.fx-about-domain-list>a{transition:none!important}}
