@@ -1246,3 +1246,10 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
  .ring-a{animation-name:fx-ring-a!important}.ring-b{animation-name:fx-rotate!important}.ring-c{animation-name:fx-rotate-rev!important}
  .fx-domain{animation-name:fx-node-float!important}
 }
+
+/* Official FrontierXLab brand lockup */
+.fx-brand{display:flex;align-items:center;flex:0 0 auto;width:clamp(220px,24vw,370px);max-width:42vw}
+.fx-brand img{display:block;width:100%;height:auto;max-height:66px;object-fit:contain;filter:drop-shadow(0 0 9px #1ccfff22)}
+.fx-planet-brand img{width:42%;height:auto;max-height:100px;object-fit:contain}
+.fx-planet-brand b{display:none}
+@media(max-width:800px){.fx-brand{width:clamp(190px,48vw,290px);max-width:72vw}.fx-brand img{max-height:54px}}
