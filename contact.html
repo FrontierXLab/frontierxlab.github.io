@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | FrontierXLab — Research & Innovation</title>
+<meta name="description" content="Contact FrontierXLab for research collaboration, academic partnerships, interdisciplinary projects and technical discussions.">
+<meta name="theme-color" content="#061326">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20261208-contact01">
+<style>
+.fx-contact-page{background:#061326;color:#f4f7fb;min-height:75vh;overflow:hidden}
+.fx-contact-hero{position:relative;padding:112px max(6vw,24px) 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center;max-width:1440px;margin:auto}
+.fx-contact-hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid #4aa9e822;border-radius:50%;right:3%;top:-230px;box-shadow:0 0 100px #4aa9e811,inset 0 0 80px #4aa9e811;pointer-events:none}
+.fx-contact-copy,.fx-contact-art{position:relative;z-index:1}
+.fx-contact-copy h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0}
+.fx-contact-copy h1 em,.fx-contact-bottom h2 em{font-style:normal;background:linear-gradient(100deg,#78d5ff,#9c8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fx-contact-copy>p:not(.fx-eyebrow){color:#a9bad0;line-height:1.85;max-width:650px;font-size:1.05rem}
+.fx-contact-art{min-height:340px;display:grid;place-items:center}
+.fx-contact-orbit{position:absolute;width:300px;height:300px;border:1px solid #4aa9e855;border-radius:50%;transform:rotate(-28deg) scaleY(.55);animation:contactOrbit 18s linear infinite}
+.fx-contact-orbit:before{content:"";position:absolute;left:13%;top:10%;width:11px;height:11px;border-radius:50%;background:#78d5ff;box-shadow:0 0 22px #78d5ff}
+.fx-contact-orbit.two{width:390px;height:390px;transform:rotate(38deg) scaleY(.55);animation-duration:25s;animation-direction:reverse;border-color:#9c8cff44}
+.fx-contact-core{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#183b5b,#09172b 68%);border:1px solid #65c7ff77;display:grid;place-items:center;box-shadow:0 0 65px #278dd733}
+.fx-contact-core img{width:88px;height:88px}
+@keyframes contactOrbit{to{rotate:360deg}}
+.fx-contact-section{max-width:1240px;margin:0 auto;padding:30px 24px 100px}
+.fx-contact-kicker{color:#78d5ff;font-size:.76rem;letter-spacing:.16em;font-weight:800;margin-bottom:24px}
+.fx-contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fx-contact-card{padding:28px;border:1px solid #28425e;background:linear-gradient(145deg,#0b1c30,#091629);border-radius:18px;min-height:190px;transition:transform .25s,border-color .25s,background .25s}
+.fx-contact-card:hover{transform:translateY(-5px);border-color:#4aa9e8;background:linear-gradient(145deg,#102742,#0a192c)}
+.fx-contact-card .num{color:#78d5ff;font-size:.75rem;letter-spacing:.14em;font-weight:700}
+.fx-contact-card h2{font-size:1.3rem;margin:18px 0 9px}
+.fx-contact-card p{color:#9aadc2;line-height:1.7;margin:0 0 20px}
+.fx-contact-card a{color:#78d5ff;text-decoration:none;font-weight:700}
+.fx-contact-bottom{margin-top:64px;padding:44px;border:1px solid #294662;border-radius:22px;background:radial-gradient(ellipse at 90% 0%,#16385888,transparent 50%),#0a192b}
+.fx-contact-bottom h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.08;margin:12px 0}
+.fx-contact-bottom p{color:#a9bad0;max-width:650px;line-height:1.8}
+.fx-contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.fx-contact-links a{display:inline-flex;align-items:center;padding:13px 19px;border:1px solid #4aa9e877;border-radius:9px;color:#eaf6ff;text-decoration:none;font-weight:700}
+.fx-contact-links a:first-child{background:linear-gradient(100deg,#248ed0,#5a79db);border-color:transparent}
+.fx-contact-note{font-size:.82rem!important;color:#8196ae!important;margin-top:20px}
+@media(max-width:760px){.fx-contact-hero{grid-template-columns:1fr;padding-top:78px;gap:10px}.fx-contact-art{min-height:250px}.fx-contact-orbit{width:220px;height:220px}.fx-contact-orbit.two{width:290px;height:290px}.fx-contact-core{width:118px;height:118px}.fx-contact-core img{width:70px;height:70px}.fx-contact-grid{grid-template-columns:1fr}.fx-contact-bottom{padding:28px 22px}}
+@media(prefers-reduced-motion:reduce){.fx-contact-orbit{animation:none}.fx-contact-card{transition:none}}
+</style>
+</head>
+<body>
+<header class="fx-header"><nav class="fx-nav" aria-label="Main navigation">
+<a class="fx-brand" href="index.html" aria-label="FrontierXLab home"><img src="images/frontierx-brand.svg" alt="FrontierXLab — AI, Robotics, Healthcare, Intelligent Systems"></a>
+<button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<ul class="fx-menu"><li><a href="index.html">Home</a></li><li><a href="research.html">Research⌄</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html">Projects</a></li><li><a href="team.html">People</a></li><li><a href="resources.html">Resources⌄</a></li><li><a href="about.html">About</a></li><li><a class="fx-contact active" href="contact.html">Contact ↗</a></li></ul>
+</nav></header>
+<main class="fx-contact-page">
+<section class="fx-contact-hero">
+<div class="fx-contact-copy"><div class="fx-pill"><span></span> CONNECT WITH FRONTIERXLAB</div><p class="fx-eyebrow">RESEARCH · PARTNERSHIPS · SHARED INNOVATION</p>
+<h1>Let’s start a<br><em>meaningful conversation.</em></h1>
+<p>Have a research question, an interdisciplinary idea or a potential collaboration in mind? We welcome thoughtful conversations that connect research, engineering and real-world challenges.</p>
+<a class="fx-button primary" href="mailto:diptapal4@gmail.com?subject=Research%20%26%20Collaboration%20Inquiry">Email FrontierXLab <span>↗</span></a>
+</div>
+<div class="fx-contact-art" aria-hidden="true"><div class="fx-contact-orbit"></div><div class="fx-contact-orbit two"></div><div class="fx-contact-core"><img src="images/frontierx-logo.svg" alt=""></div></div>
+</section>
+<section class="fx-contact-section">
+<div class="fx-contact-kicker">01 / WAYS TO CONNECT</div>
+<div class="fx-contact-grid">
+<article class="fx-contact-card"><span class="num">01 — RESEARCH</span><h2>Research Collaboration</h2><p>Discuss joint research, shared methodologies, publications, datasets or interdisciplinary investigations.</p><a href="mailto:diptapal4@gmail.com?subject=Research%20Collaboration">Discuss research ↗</a></article>
+<article class="fx-contact-card"><span class="num">02 — ACADEMIA</span><h2>Academic Partnerships</h2><p>Connect about university engagement, student research, academic exchange and institutional collaboration.</p><a href="mailto:diptapal4@gmail.com?subject=Academic%20Partnership">Explore a partnership ↗</a></article>
+<article class="fx-contact-card"><span class="num">03 — INNOVATION</span><h2>Project Proposals</h2><p>Share an engineering challenge, prototype concept or technology-focused project idea for discussion.</p><a href="mailto:diptapal4@gmail.com?subject=Project%20Proposal">Propose a project ↗</a></article>
+<article class="fx-contact-card"><span class="num">04 — COMMUNITY</span><h2>Speaking &amp; Other Enquiries</h2><p>For technical discussions, research events, knowledge exchange and other professional enquiries.</p><a href="mailto:diptapal4@gmail.com?subject=General%20Enquiry">Send an enquiry ↗</a></article>
+</div>
+<div class="fx-contact-bottom"><p class="fx-eyebrow">DIRECT CONTACT</p><h2>Every meaningful idea<br>starts with <em>a conversation.</em></h2><p>For all enquiries, reach out by email. You can also connect through professional research and networking platforms.</p>
+<div class="fx-contact-links"><a href="mailto:diptapal4@gmail.com?subject=FrontierXLab%20Enquiry">diptapal4@gmail.com ↗</a><a href="https://www.linkedin.com/in/dipta-paul/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.researchgate.net/profile/Dipta-Paul-2" target="_blank" rel="noopener">ResearchGate ↗</a></div>
+<p class="fx-contact-note">Email links open your default mail application with a suggested subject. This static website does not collect or store form submissions.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="container"><p>© 2026 FrontierXLab. An Independent, Interdisciplinary Research &amp; Innovation Lab.</p></div></footer>
+<script src="js/script.js?v=20261208-contact01"></script>
+</body></html>
