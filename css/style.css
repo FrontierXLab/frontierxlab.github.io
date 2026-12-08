@@ -1181,3 +1181,38 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
 @media(max-width:800px){.fx-nav{min-height:70px}.fx-nav .menu-toggle{display:block}.fx-menu{display:none;position:absolute;top:100%;left:0;width:100%;padding:15px 22px 22px;background:#061326f7;border-top:1px solid #1b4569;flex-direction:column;align-items:stretch;gap:5px}.fx-menu.active{display:flex}.fx-menu a{display:block;padding:10px 8px;font-size:14px}.fx-menu a.active{border-radius:10px}.fx-hero{padding:38px 20px 45px}.fx-hero-inner{grid-template-columns:1fr;gap:8px}.fx-copy{text-align:center;margin:auto}.fx-copy h1{font-size:clamp(34px,7vw,52px)}.fx-lead{margin-inline:auto}.fx-actions,.fx-metrics{justify-content:center}.fx-pill{margin-bottom:16px}.fx-universe{width:min(100%,580px)}.fx-focus{padding-inline:20px}}
 @media(max-width:520px){.fx-brand{font-size:19px}.fx-brand img{width:42px;height:42px}.fx-brand small{font-size:7px}.fx-hero{padding:30px 15px 38px}.fx-eyebrow{font-size:8px}.fx-copy h1{font-size:34px}.fx-lead{font-size:14px}.fx-button{padding:11px 13px;font-size:12px}.fx-metrics div{min-width:0;padding:0 10px}.fx-metrics b{font-size:21px}.fx-metrics span{font-size:10px}.fx-universe{width:100%;max-width:410px}.fx-domain{font-size:8px;gap:5px}.fx-domain b{width:32px;height:32px;font-size:17px}.d-health{left:-2%}.d-robot{right:-3%}.d-mobility{left:-3%}.d-energy{right:-3%}.fx-planet-brand span{font-size:8px}.fx-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fx-focus-card{min-height:112px}.fx-focus-card strong{font-size:12px}.fx-section-heading{gap:10px}.fx-section-heading h2{font-size:11px}.fx-section-heading span{width:30px}.fx-intro-links{gap:14px;flex-direction:column;align-items:center}}
 @media(prefers-reduced-motion:reduce){.fx-cursor{animation:none}.fx-ring{animation:none}.fx-button,.fx-focus-card{transition:none}}
+
+
+/* CONTINUOUS MOTION LAYER — DESKTOP + MOBILE */
+.fx-hero{background-size:140% 140%;animation:fx-nebula-drift 24s ease-in-out infinite alternate}
+.fx-stars{animation:fx-starfield-drift 38s linear infinite}
+.fx-planet{animation:fx-planet-float 7s ease-in-out infinite;will-change:transform}
+.fx-planet:after{content:"";position:absolute;inset:-3px;border-radius:50%;border:1px solid #69e5ff88;box-shadow:0 0 28px #1bbcff77;animation:fx-planet-pulse 4s ease-in-out infinite;pointer-events:none}
+.fx-planet-shine{background:linear-gradient(115deg,#baf4ff55 0%,transparent 34%,#0009 82%),linear-gradient(90deg,transparent 35%,#8deaff22 50%,transparent 65%);background-size:100% 100%,220% 100%;animation:fx-planet-shimmer 9s ease-in-out infinite}
+.fx-land{animation:fx-land-drift 9s ease-in-out infinite alternate}.land-b{animation-delay:-3s}.land-c{animation-delay:-6s}
+.fx-planet-halo{animation:fx-halo-breathe 6s ease-in-out infinite}
+.fx-ring{transform-origin:center;will-change:transform}.ring-a{animation:fx-ring-a 26s linear infinite}.ring-b{animation:fx-rotate 32s linear infinite}.ring-c{animation:fx-rotate-rev 42s linear infinite}
+.fx-domain{animation:fx-node-float 5.5s ease-in-out infinite;will-change:transform}.d-health{animation-delay:-1.2s}.d-robot{animation-delay:-2.4s}.d-energy{animation-delay:-3.6s}.d-agri{animation-delay:-4.4s}.d-mobility{animation-delay:-.6s}
+.fx-domain b{animation:fx-node-glow 3.4s ease-in-out infinite}.d-health b{animation-delay:-.7s}.d-robot b{animation-delay:-1.4s}.d-energy b{animation-delay:-2.1s}
+.fx-platform{animation:fx-platform-pulse 4s ease-in-out infinite}
+.fx-focus-card{position:relative;isolation:isolate;overflow:hidden}
+.fx-focus-card:before{content:"";position:absolute;inset:-70% -35%;z-index:-1;background:linear-gradient(110deg,transparent 40%,#69eaff18 50%,transparent 60%);transform:translateX(-70%) rotate(12deg);animation:fx-card-sheen 8s ease-in-out infinite}
+.fx-focus-card:nth-child(2):before{animation-delay:-1.2s}.fx-focus-card:nth-child(3):before{animation-delay:-2.4s}.fx-focus-card:nth-child(4):before{animation-delay:-3.6s}.fx-focus-card:nth-child(5):before{animation-delay:-4.8s}.fx-focus-card:nth-child(6):before{animation-delay:-6s}
+.fx-pill span{animation:fx-status-pulse 2s ease-in-out infinite}
+.fx-button.primary{background-size:180% 180%;animation:fx-button-flow 6s ease infinite}
+@keyframes fx-nebula-drift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@keyframes fx-starfield-drift{from{background-position:0 0,43px 71px}to{background-position:0 520px,43px -329px}}
+@keyframes fx-planet-float{0%,100%{transform:translate3d(0,0,0) rotate(-1deg)}50%{transform:translate3d(0,-13px,0) rotate(1deg)}}
+@keyframes fx-planet-pulse{0%,100%{opacity:.28;transform:scale(1)}50%{opacity:.8;transform:scale(1.035)}}
+@keyframes fx-planet-shimmer{0%,100%{background-position:0 0,-110% 0}50%{background-position:0 0,110% 0}}
+@keyframes fx-land-drift{0%{translate:-3px 1px;filter:drop-shadow(0 0 3px #60dfff)}100%{translate:4px -3px;filter:drop-shadow(0 0 9px #60dfff)}}
+@keyframes fx-halo-breathe{0%,100%{opacity:.45;scale:.92}50%{opacity:.9;scale:1.08}}
+@keyframes fx-ring-a{from{transform:rotate(-19deg)}to{transform:rotate(341deg)}}
+@keyframes fx-node-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes fx-node-glow{0%,100%{box-shadow:0 0 12px #14bfff55}50%{box-shadow:0 0 27px #14bfffc9,0 0 48px #8b5cff44}}
+@keyframes fx-platform-pulse{0%,100%{opacity:.65;filter:brightness(.9);scale:1}50%{opacity:1;filter:brightness(1.35);scale:1.025}}
+@keyframes fx-card-sheen{0%,65%{transform:translateX(-75%) rotate(12deg)}90%,100%{transform:translateX(75%) rotate(12deg)}}
+@keyframes fx-status-pulse{0%,100%{box-shadow:0 0 6px var(--fx-cyan);opacity:.75}50%{box-shadow:0 0 18px var(--fx-cyan);opacity:1}}
+@keyframes fx-button-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(max-width:800px){.fx-planet{animation-duration:8s}.fx-domain{animation-duration:6.5s}.fx-stars{animation-duration:52s}}
+@media(prefers-reduced-motion:reduce){.fx-hero,.fx-stars,.fx-planet,.fx-planet:after,.fx-planet-shine,.fx-land,.fx-planet-halo,.fx-ring,.fx-domain,.fx-domain b,.fx-platform,.fx-focus-card:before,.fx-pill span,.fx-button.primary{animation:none!important;transition:none!important}.fx-planet,.fx-domain,.fx-focus-card{translate:none}}
