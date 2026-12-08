@@ -1451,3 +1451,48 @@ html,body{background:var(--fx-night);color:var(--fx-white);font-family:Inter,Ari
 @media(max-width:800px){.fx-project-hero{grid-template-columns:1fr;padding:60px 6% 30px;text-align:center}.fx-project-hero-copy{margin:auto}.fx-project-hero-art{width:min(75vw,290px)}.fx-project-intro,.fx-project-library{padding:65px 6%}.fx-project-intro-grid{grid-template-columns:1fr;gap:18px}.fx-project-library{padding-inline:6%}}
 @media(max-width:560px){.fx-project-hero h1{font-size:39px}.fx-project-grid{grid-template-columns:1fr}.fx-project-card-art{height:135px}.fx-project-card-content{padding:19px}.fx-project-card h3{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.fx-project-stars,.fx-project-orbit,.fx-project-node,.fx-project-card-art:before,.fx-project-card-art:after{animation:none!important}.fx-project-card,.fx-project-filter button{transition:none!important}}
+
+
+/* PEOPLE PAGE — FRONTIERXLAB */
+.fx-people{background:#061326;color:#f5f8ff;overflow:hidden}
+.fx-people-hero{position:relative;isolation:isolate;min-height:400px;padding:70px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 78% 45%,#174a79 0%,transparent 44%),linear-gradient(115deg,#061326,#081b34)}
+.fx-people-stars{position:absolute;inset:0;z-index:-1;opacity:.38;background-image:radial-gradient(#6edcff 1px,transparent 1.5px),radial-gradient(#9979ff 1px,transparent 1.5px);background-size:125px 125px,185px 185px;animation:fx-starfield-drift 42s linear infinite}
+.fx-people-hero-copy{max-width:700px;position:relative;z-index:2}
+.fx-people-hero h1{font-size:clamp(40px,5.2vw,66px);line-height:1.07;letter-spacing:-.05em;margin:14px 0 18px}
+.fx-people-hero h1 em,.fx-collab-heading h2 em,.fx-people-cta h2 em{font-style:normal;background:linear-gradient(90deg,#29d6ee,#5b9eff,#a879ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.fx-people-hero-copy>p:not(.fx-eyebrow){max-width:630px;color:#bfd0e3;font-size:15px;line-height:1.85;margin-bottom:25px}
+.fx-people-hero-mark{width:min(100%,310px);aspect-ratio:1;margin:auto;position:relative;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#123b62,#07192e 65%,transparent 72%)}
+.fx-people-hero-mark img{width:38%;z-index:2;filter:drop-shadow(0 0 22px #24d9ff88);animation:fx-planet-float 6s ease-in-out infinite}
+.fx-people-orbit{position:absolute;width:95%;height:40%;border:1px solid #34d5f2aa;border-radius:50%;transform:rotate(-32deg);animation:fx-ring-a 20s linear infinite}
+.fx-people-orbit.two{width:72%;height:100%;border-color:#9b6cff88;animation:fx-rotate 28s linear infinite}
+.fx-founder-section,.fx-collaborators{max-width:1320px;margin:auto;padding:78px 6%}
+.fx-founder-card{display:grid;grid-template-columns:minmax(250px,.7fr) 1.3fr;gap:45px;align-items:center;padding:30px;border:1px solid #1b5277;border-radius:20px;background:linear-gradient(145deg,#0e2a49,#091b32)}
+.fx-founder-photo{position:relative;max-width:360px;margin:auto;aspect-ratio:4/5;border-radius:15px;overflow:hidden;background:#102b48;border:1px solid #31789a}
+.fx-founder-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#06132699)}
+.fx-founder-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.fx-founder-info h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;margin:6px 0}
+.fx-founder-role{color:#64dcf5;font-weight:700;font-size:14px;margin-bottom:18px}
+.fx-founder-bio{color:#b5c7db;font-size:13px;line-height:1.9;margin:12px 0}
+.fx-founder-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.fx-founder-tags span{font-size:10px;color:#b9d8eb;border:1px solid #285476;border-radius:20px;padding:6px 10px;background:#0a2038}
+.fx-founder-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;padding-top:18px;border-top:1px solid #234661}
+.fx-founder-links a,.fx-collab-group>a{font-size:11px;color:#69ddf5;font-weight:700}
+.fx-collab-heading{display:grid;grid-template-columns:1fr .85fr;gap:8%;align-items:end;margin-bottom:32px}
+.fx-collab-heading h2{font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.04em}
+.fx-collab-heading>p{font-size:12px;line-height:1.85;color:#aebfd3}
+.fx-collab-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fx-collab-group{padding:24px;border:1px solid #1b4c70;border-radius:16px;background:linear-gradient(145deg,#0d2846,#091a30)}
+.fx-collab-group:last-child{grid-column:1/-1}
+.fx-collab-group-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#65d8f1;font-size:9px;font-weight:800;letter-spacing:.12em}
+.fx-collab-group-head small{color:#8da8c2;font-size:9px}
+.fx-collab-group h3{font-size:17px;line-height:1.4;margin:13px 0}
+.fx-name-list{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 20px}
+.fx-name-list span{font-size:10px;padding:7px 10px;border-radius:20px;background:#102b49;border:1px solid #285476;color:#c4d7e9}
+.fx-name-list b{color:#5ee0f6;font-size:8px;margin-left:4px}
+.fx-collab-note{margin-top:20px;color:#8fa7c0;font-size:10px;line-height:1.8}
+.fx-people-cta{text-align:center;padding:80px 6%;background:radial-gradient(ellipse at 50% 100%,#174d7c 0%,transparent 60%),#081a30;border-top:1px solid #173e60}
+.fx-people-cta h2{font-size:clamp(34px,5vw,52px);line-height:1.1;letter-spacing:-.04em;margin:12px 0}
+.fx-people-cta>p:not(.fx-eyebrow){color:#afc1d5;margin:0 auto 24px;max-width:620px;line-height:1.8;font-size:13px}
+@media(max-width:800px){.fx-people-hero{grid-template-columns:1fr;padding:60px 6% 30px;text-align:center}.fx-people-hero-copy{margin:auto}.fx-people-hero-mark{width:min(75vw,280px)}.fx-founder-section,.fx-collaborators{padding:65px 6%}.fx-founder-card{grid-template-columns:1fr;gap:25px;padding:22px}.fx-founder-photo{width:min(100%,300px);aspect-ratio:1}.fx-collab-heading{grid-template-columns:1fr;gap:18px}}
+@media(max-width:560px){.fx-people-hero h1{font-size:39px}.fx-collab-groups{grid-template-columns:1fr}.fx-collab-group:last-child{grid-column:auto}.fx-founder-links{gap:12px}.fx-founder-links a{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.fx-people-stars,.fx-people-hero-mark img,.fx-people-orbit{animation:none!important}}
